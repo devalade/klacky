@@ -6,11 +6,13 @@ plus the tooling used to audit, trim, and convert them.
 
 Typing on a laptop keyboard that sounds like a Gateron Milky Yellow is the whole point.
 
+Repo name is `klacky`: Clacky is the player, Klack is where the reference recordings come from.
+
 ## Install
 
 ```bash
-git clone https://github.com/devalade/macos-keyboard-sound-packs.git
-cd macos-keyboard-sound-packs
+git clone https://github.com/devalade/klacky.git
+cd klacky
 
 # copy every pack
 cp -R packs/* "$HOME/Library/Application Support/Clacky/SoundPacks/"
